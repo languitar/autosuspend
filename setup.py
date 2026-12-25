@@ -14,6 +14,7 @@ extras_require = {
     "JSONPath": ["jsonpath-ng", "requests"],
     "Logind": ["dbus-python"],
     "ical": ["requests", "icalendar", "python-dateutil", "tzlocal"],
+    "cron": ["croniter", "tzlocal"],
     "localfiles": ["requests-file"],
     "logactivity": ["python-dateutil", "tzdata"],
     "test": [
