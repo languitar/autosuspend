@@ -77,6 +77,7 @@ rst_epilog = """
 .. _jsonpath-ng: https://github.com/h2non/jsonpath-ng
 .. _JSONPath: https://goessner.net/articles/JsonPath/
 .. _tzdata: https://pypi.org/project/tzdata/:w
+.. _croniter: https://pypi.org/project/croniter/
 
 .. |project| replace:: {project}
 .. |project_bold| replace:: **{project}**

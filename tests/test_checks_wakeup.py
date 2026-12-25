@@ -6,8 +6,10 @@ from autosuspend.checks import Wakeup
 @pytest.mark.parametrize(
     "name",
     [
+        "At",
         "Calendar",
         "Command",
+        "Cron",
         "File",
         "Periodic",
         "SystemdTimer",
