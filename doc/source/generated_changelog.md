@@ -1,3 +1,13 @@
+# [11.4.0](https://github.com/languitar/autosuspend/compare/v11.3.0...v11.4.0) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** add missing commit-analyzer to lock file ([6c58f65](https://github.com/languitar/autosuspend/commit/6c58f65e74ebc4cbda4770763b3a8f4389cdfd64))
+
+### Features
+
+* add cron and at wakeup checks ([34f4d40](https://github.com/languitar/autosuspend/commit/34f4d4028605c3df56d2d1f079b2632f11057dc9)), closes [#96](https://github.com/languitar/autosuspend/issues/96)
+
 # [11.3.0](https://github.com/languitar/autosuspend/compare/v11.2.0...v11.3.0) (2026-06-30)
 
 
